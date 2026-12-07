@@ -30,7 +30,6 @@
                 <label>Implemented</label>
                 <default>false</default>
             </value>
-            <sorted>true</sorted>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
